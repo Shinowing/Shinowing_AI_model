@@ -3,3 +3,4 @@
 *.index filter=lfs diff=lfs merge=lfs -text
 *.flac filter=lfs diff=lfs merge=lfs -text
 *.mp4 filter=lfs diff=lfs merge=lfs -text
+*.sf_pkg filter=lfs diff=lfs merge=lfs -text

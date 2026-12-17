@@ -1,2 +1,1 @@
-Roxy.pth 放在 assets\weights
-Roxy.index 放在 assets\indices
+SVC Fusion打开网页以后在小工具中导入模型包Roxy.sf_pkg即可
